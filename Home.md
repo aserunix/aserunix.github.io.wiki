@@ -1,6 +1,3 @@
-<!DOCTYPE html>
-<head>
-</head>
 <body>
 <h1>Welcome to the my wiki!</h1>
 <br/>
